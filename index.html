@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>分账应用</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>分账应用</h1>
+    
+    <section id="members">
+        <h2>成员列表</h2>
+        <input type="text" id="memberName" placeholder="输入成员姓名">
+        <button id="addMember">添加成员</button>
+        <ul id="memberList"></ul>
+    </section>
+    
+    <section id="directSplit">
+        <h2>直接分账模式</h2>
+        <select id="directPayer">
+            <option value="">选择付款人</option>
+        </select>
+        <input type="number" id="totalAmount" placeholder="总金额">
+        <button id="splitDirect">平均分账</button>
+    </section>
+    
+    <section id="manualSplit">
+        <h2>手动分账模式</h2>
+        <select id="manualPayer">
+            <option value="">选择付款人</option>
+        </select>
+        <input type="number" id="manualAmount" placeholder="金额">
+        <div id="memberCheckboxes"></div>
+        <button id="splitManual">手动分账</button>
+    </section>
+    
+    <section id="summary">
+        <h2>总结</h2>
+        <ul id="summaryList"></ul>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
